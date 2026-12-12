@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema en Modo Noche garantizando legibilidad y alto contraste -->
+    <style name="Base.Theme.FixITQ" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/itq_primary</item>
+        <item name="colorPrimaryVariant">@color/itq_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/gris_fondo</item>
+        <item name="android:textColorPrimary">@color/texto_principal</item>
+        <item name="android:textColorSecondary">@color/texto_secundario</item>
+        <item name="android:textColorHint">@color/texto_hint</item>
+    </style>
+
+    <style name="Theme.FixITQ" parent="Base.Theme.FixITQ" />
+</resources>

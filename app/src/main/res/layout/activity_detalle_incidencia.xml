@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout para la pantalla de Detalle y Actualización de Incidencia con alto contraste -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/gris_fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Imagen de la incidencia -->
+        <ImageView
+            android:id="@+id/ivDetalleImagen"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="#DDDDDD"
+            android:contentDescription="Imagen Evidencia" />
+
+        <!-- Título en color oscuro de alto contraste -->
+        <TextView
+            android:id="@+id/tvDetalleTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Título de la Incidencia"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/texto_principal" />
+
+        <!-- Badge de Estado Actual -->
+        <TextView
+            android:id="@+id/tvDetalleEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Pendiente"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@color/estado_pendiente"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Edificio / Área -->
+        <TextView
+            android:id="@+id/tvDetalleEdificio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Edificio: Edificio A"
+            android:textSize="16sp"
+            android:textColor="@color/texto_principal" />
+
+        <!-- Fecha -->
+        <TextView
+            android:id="@+id/tvDetalleFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Fecha: 12/03/2025 10:30 AM"
+            android:textSize="14sp"
+            android:textColor="@color/texto_secundario" />
+
+        <!-- Usuario Reportador -->
+        <TextView
+            android:id="@+id/tvDetalleUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Reportado por: usuario@itq.edu.mx"
+            android:textSize="14sp"
+            android:textColor="@color/texto_secundario" />
+
+        <!-- Coordenadas Geográficas -->
+        <TextView
+            android:id="@+id/tvDetalleCoordenadas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Coordenadas: 20.593184, -100.392601"
+            android:textSize="14sp"
+            android:textColor="@color/texto_secundario" />
+
+        <!-- Descripción Completa -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Descripción:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/texto_principal"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/tvDetalleDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Descripción detallada de la incidencia reportada..."
+            android:textSize="15sp"
+            android:textColor="@color/texto_principal" />
+
+        <!-- Sección para Cambiar / Actualizar Estado -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cambiar Estado de Incidencia:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/texto_principal"
+            android:layout_marginTop="24dp" />
+
+        <Spinner
+            android:id="@+id/spCambiarEstado"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:spinnerMode="dropdown" />
+
+        <Button
+            android:id="@+id/btnActualizarEstado"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/actualizar_estado"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/itq_primary" />
+
+        <ProgressBar
+            android:id="@+id/pbDetalle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</ScrollView>

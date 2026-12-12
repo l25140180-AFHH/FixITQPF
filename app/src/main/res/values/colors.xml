@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF1E162B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="itq_primary">#9A6BFF</color> <!-- Morado pastel principal -->
+    <color name="itq_primary_dark">#6F42C1</color> <!-- Morado intenso para contraste -->
+    <color name="itq_accent">#E07BE0</color> <!-- Lila rosado pastel de acento -->
+
+    <!-- Colores para texto con alto contraste -->
+    <color name="texto_principal">#241738</color> <!-- Morado muy oscuro de alta legibilidad -->
+    <color name="texto_secundario">#5A4A73</color> <!-- Lavanda oscuro para textos secundarios -->
+    <color name="texto_hint">#84749E</color> <!-- Lavanda medio para hints y sugerencias -->
+
+    <!-- Colores de fondo de tarjetas y pantallas -->
+    <color name="gris_fondo">#FBF7FF</color> <!-- Fondo pastel lila muy suave -->
+    <color name="blanco_tarjeta">#F4ECFF</color> <!-- Tarjetas en tono pastel claro -->
+
+    <!-- Colores de estado de incidencias -->
+    <color name="estado_pendiente">#F2994A</color> <!-- Durazno/naranja suave para Pendiente -->
+    <color name="estado_proceso">#6C8EFF</color> <!-- Azul pastel/periwinkle para En Proceso -->
+    <color name="estado_resuelto">#4ECDC4</color> <!-- Menta/turquesa suave para Resuelto -->
+</resources>

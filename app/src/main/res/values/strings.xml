@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FixITQ</string>
+    <string name="iniciar_sesion">Entrar</string>
+    <string name="registrarse">Crear Cuenta</string>
+    <string name="correo">Correo Institucional</string>
+    <string name="contrasena">Clave de Acceso</string>
+    <string name="nombre_completo">Nombre y Apellidos</string>
+    <string name="titulo_incidencia">Asunto del Reporte</string>
+    <string name="descripcion_incidencia">Detalles del problema</string>
+    <string name="edificio">Área o Edificio</string>
+    <string name="estado">Estatus Actual</string>
+    <string name="fecha">Fecha de Registro</string>
+    <string name="usuario">Enviado por</string>
+    <string name="coordenadas">Posición GPS (Lat, Lng)</string>
+    <string name="simular_ubicacion">Usar ubicación simulada en el ITQ</string>
+    <string name="crear_reporte">Reportar Falla</string>
+    <string name="guardar_reporte">Publicar Reporte</string>
+    <string name="ver_mapa">Explorar Mapa</string>
+    <string name="cerrar_sesion">Salir de la Cuenta</string>
+    <string name="tomar_foto">Capturar Foto</string>
+    <string name="seleccionar_galeria">Elegir de Galería</string>
+    <string name="sin_incidencias">Aún no hay reportes en esta sección.</string>
+    <string name="actualizar_estado">Cambiar Estatus</string>
+
+    <!-- Catálogo de edificios y espacios del Campus ITQ (Querétaro) -->
+    <string-array name="opciones_edificios">
+        <item>Edificio A</item>
+        <item>Edificio B</item>
+        <item>Edificio C</item>
+        <item>Edificio D</item>
+        <item>Edificio E</item>
+        <item>Edificio F</item>
+        <item>Edificio G</item>
+        <item>Edificio H</item>
+        <item>Edificio I</item>
+        <item>Edificio J</item>
+        <item>Edificio K</item>
+        <item>Biblioteca</item>
+        <item>Cafetería</item>
+        <item>Laboratorio de Cómputo</item>
+        <item>Laboratorio de Electrónica e Industrial</item>
+        <item>Edificio de Inglés</item>
+        <item>Auditorio</item>
+        <item>Edificio de Ciencias Básicas</item>
+        <item>Canchas Deportivas</item>
+        <item>Estacionamiento</item>
+        <item>Áreas Verdes / Exterior</item>
+        <item>Otro Espacio</item>
+    </string-array>
+</resources>
