@@ -30,7 +30,10 @@
 | **Notificaciones FCM** | * No implementado* | * No implementado *                                                                                                                                      |
 | **Arquitectura / Código** | Implementado       | Código fuente en **Java** con actividades, modelos (`Incidencia`), utilidades (`CampusUtils`) y layouts XML.                                             |
 
-
+## 5.Capturas de pantalla
+![Captura ](img_1.png)
+![Captura 1](img.png)
+![Captura 2](img_2.png)
 
 ## 4. Instrucciones de Compilación y Ejecución
 
